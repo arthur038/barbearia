@@ -26,7 +26,8 @@ int idade;
     
     else if (idade >=100) {
     
-        printf("idade invalida\n");
+
+        printf("idade invalida/you are dead\n");
     }
     
     
